@@ -35,7 +35,7 @@ If you see something like "Python 3.8" or higher, **skip to Step 2**.
 
 **Option A - If you have Git:**
 ```bash
-git clone https://github.com/chromaglow/27z-6_role_evaluator.git
+git clone https://github.com/ezrashivelystjarna/27z-6_role_evaluator.git
 cd 27z-6_role_evaluator
 ```
 

@@ -23,7 +23,7 @@ setup(
     long_description_content_type="text/markdown",
     author="Your Name",  # TODO: Update with your name
     author_email="your.email@example.com",  # TODO: Update with your email
-    url="https://github.com/chromaglow/27z-6_role_evaluator",
+    url="https://github.com/ezrashivelystjarna/27z-6_role_evaluator",
     license="MIT",
     
     # Package discovery

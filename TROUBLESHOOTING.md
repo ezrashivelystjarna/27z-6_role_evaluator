@@ -217,7 +217,7 @@ You should see folders: `app`, `data`, `docs`, `scripts`, `tools`
 **Solution:**
 ```cmd
 git init
-git remote add origin https://github.com/chromaglow/27z-6_role_evaluator.git
+git remote add origin https://github.com/ezrashivelystjarna/27z-6_role_evaluator.git
 ```
 
 ---
@@ -232,7 +232,7 @@ git remote add origin https://github.com/chromaglow/27z-6_role_evaluator.git
 **Solution:**
 ```cmd
 git remote -v
-git remote set-url origin https://github.com/chromaglow/27z-6_role_evaluator.git
+git remote set-url origin https://github.com/ezrashivelystjarna/27z-6_role_evaluator.git
 ```
 
 ---
